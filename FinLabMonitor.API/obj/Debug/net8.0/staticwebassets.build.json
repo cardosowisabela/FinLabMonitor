@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "FO5BFPtOBlMzHYk48JOLwxVsSQe6xWnZnkEsZdbG1NI=",
+  "Source": "FinLabMonitor.API",
+  "BasePath": "_content/FinLabMonitor.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
